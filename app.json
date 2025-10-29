@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Puriva Studio",
+    "slug": "puriva-studio",
+    "scheme": "puriva",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "extra": {
+      "env": "mock"
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}

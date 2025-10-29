@@ -1,0 +1,23 @@
+{
+  "home": {
+    "heroTitle": "Unleash Your Flow",
+    "ctaShop": "Shop New Arrivals",
+    "usp": [
+      "Fit Guarantee",
+      "EU Express Shipping",
+      "Responsible Materials"
+    ],
+    "featuredCapsules": "Featured Capsules",
+    "bestsellers": "Bestsellers",
+    "lookbook": "Lookbook"
+  },
+  "common": {
+    "addToCart": "Add to cart",
+    "wishlist": "Wishlist",
+    "size": "Size",
+    "color": "Color",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Retry"
+  }
+}
