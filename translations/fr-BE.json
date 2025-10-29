@@ -1,0 +1,23 @@
+{
+  "home": {
+    "heroTitle": "Libérez votre flux",
+    "ctaShop": "Explorer les nouveautés",
+    "usp": [
+      "Garantie coupe parfaite",
+      "Livraison rapide UE",
+      "Matières responsables"
+    ],
+    "featuredCapsules": "Capsules en vedette",
+    "bestsellers": "Meilleures ventes",
+    "lookbook": "Lookbook"
+  },
+  "common": {
+    "addToCart": "Ajouter au panier",
+    "wishlist": "Liste d'envies",
+    "size": "Taille",
+    "color": "Couleur",
+    "loading": "Chargement...",
+    "error": "Une erreur s'est produite",
+    "retry": "Réessayer"
+  }
+}
